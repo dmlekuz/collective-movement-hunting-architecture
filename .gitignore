@@ -1,0 +1,15 @@
+results/
+paper/
+frozen/
+
+# macOS
+.DS_Store
+# Large local media and run output (not versioned)
+*.mp4
+baseline0.csv
+
+# Not part of the public code release
+resub/
+review-archive/
+analysis/slides/
+MLK1 VZ31 K01.2 TJ2 oglje

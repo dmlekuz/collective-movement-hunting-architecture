@@ -1,0 +1,26 @@
+"cell","n","mean","tol","nstar","cv100"
+"config: baseline",100,68,10,82,1.41
+"config: straight",100,143.8,10,80,0.74
+"config: straight-neck",100,151.6,10,84,0.73
+"config: shallow",100,169.6,10,83,0.66
+"config: shallow-neck",100,212,10.6,87,0.64
+"config: steep",100,302.8,15.1,55,0.28
+"config: steep-neck",100,358.8,17.9,43,0.23
+"vision-A 5: straight",100,89.8,10,47,0.48
+"vision-A 5: steep",100,295,14.8,40,0.2
+"vision-A 5: steep-neck",100,288.6,14.4,43,0.23
+"vision-A 10: straight",100,141.5,10,77,0.61
+"vision-A 10: steep",100,344.8,17.2,36,0.18
+"vision-A 10: steep-neck",100,363.2,18.2,36,0.18
+"vision-A 15: straight",100,147.5,10,81,0.7
+"vision-A 15: steep",100,311.2,15.6,54,0.24
+"vision-A 15: steep-neck",100,344.6,17.2,47,0.24
+"vision-A 20: straight",100,125.2,10,84,0.91
+"vision-A 20: steep",100,283.9,14.2,69,0.37
+"vision-A 20: steep-neck",100,345.2,17.3,59,0.3
+"vision-A 25: straight",100,125.5,10,88,0.98
+"vision-A 25: steep",100,283.8,14.2,66,0.35
+"vision-A 25: steep-neck",100,369.2,18.5,65,0.31
+"vision-A 35: straight",100,84.9,10,87,1.4
+"vision-A 35: steep",100,297,14.9,64,0.34
+"vision-A 35: steep-neck",100,397.9,19.9,60,0.28

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below, together with the associated paper."
+title: "Agent-based model of collective herd movement and hunting architecture"
+version: 1.1.0
+date-released: 2026-12-10
+license: CC-BY-NC-SA-3.0
+repository-code: "https://github.com/dmlekuz/collective-movement-hunting-architecture"
+authors:
+  - family-names: "Mlekuž Vrhovnik"
+    given-names: "Dimitrij"
+    affiliation: "University of Ljubljana, Faculty of Arts, Department of Archaeology"
+keywords:
+  - agent-based modelling
+  - NetLogo
+  - collective movement
+  - hunting architecture
+  - desert kites
+preferred-citation:
+  type: article
+  title: "Modelling architectural guidance in hunting traps: An agent-based approach"
+  authors:
+    - family-names: "Mlekuž Vrhovnik"
+      given-names: "Dimitrij"
+  journal: "Journal of Computer Applications in Archaeology"
+  status: submitted

@@ -1,0 +1,16 @@
+\documentclass[border=0pt]{standalone}
+\usepackage{graphicx}
+\usepackage{tikz}
+\newcommand{\plabel}[1]{\footnotesize\bfseries #1}
+\newcommand{\panel}[3]{%
+\begin{tikzpicture}
+\node[anchor=south west, inner sep=0] (img) at (0,0) {\includegraphics[page=1,clip,trim=2mm 2mm 2mm 2mm,width=#3]{#1}};
+\node[anchor=north west] at ([xshift=3mm,yshift=-1mm]img.north west) {\plabel{#2}};
+\end{tikzpicture}}
+\setlength{\tabcolsep}{1mm}
+\begin{document}
+\begin{tabular}{@{}cc@{}}
+\panel{../../figs/fields/baseline/flow.pdf}{A}{80mm} & \panel{../../figs/fields/straight/flow.pdf}{B}{80mm}\\[-1mm]
+\panel{../../figs/fields/shallow/flow.pdf}{C}{80mm} & \panel{../../figs/fields/steep/flow.pdf}{D}{80mm}
+\end{tabular}
+\end{document}

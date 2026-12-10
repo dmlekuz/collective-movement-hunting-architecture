@@ -1,0 +1,7 @@
+geometry,captured_median,runs_hitting_cap,held_at_end_median,blocked_moves_median
+shallow,131,0.92,4,19461
+shallow-neck,211,0.77,3,14397.5
+steep,314,0.76,2,9878
+steep-neck,335,0.72,1,4974.5
+straight,110,0.97,12,58414
+straight-neck,147,0.95,12.5,60753
